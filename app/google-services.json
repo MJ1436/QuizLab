@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63377158679",
+    "project_id": "quiz-lab-3cd38",
+    "storage_bucket": "quiz-lab-3cd38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63377158679:android:e41f097cc6b9cae10d2252",
+        "android_client_info": {
+          "package_name": "com.example.quizlab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDy1Fotcxg5it41Jds1vu-7S8OJeVvfJRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
